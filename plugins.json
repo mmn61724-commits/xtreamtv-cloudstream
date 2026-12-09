@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/mmn61724-commits/xtreamtv-cloudstream/main/XtreamTV-v1.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "Xtream TV",
+    "internalName": "Xtream TV",
+    "authors": ["Instinct"],
+    "description": "Live channels from an Xtream Codes login. Enter the server, username and password in the extension settings.",
+    "repositoryUrl": "https://github.com/mmn61724-commits/xtreamtv-cloudstream",
+    "tvTypes": ["Live"],
+    "language": "ar",
+    "fileSize": 33278
+  }
+]
