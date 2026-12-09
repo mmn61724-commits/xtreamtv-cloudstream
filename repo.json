@@ -1,0 +1,8 @@
+{
+  "name": "Xtream TV",
+  "description": "Xtream TV extension: live channels from an Xtream login.",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/mmn61724-commits/xtreamtv-cloudstream/main/plugins.json"
+  ]
+}
